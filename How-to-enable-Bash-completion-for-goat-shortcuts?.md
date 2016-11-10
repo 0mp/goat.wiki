@@ -2,6 +2,8 @@
 
 This is an experimental feature - it will enable shortcut completion when you use `goat` in Bash. It does not work for `cd`.
 
+Tested on macOS.
+
 ## Installation
 
 1. Install `bash-completion`.
@@ -27,10 +29,6 @@ This is an experimental feature - it will enable shortcut completion when you us
    ```
 
 3. You might need to source `~/.bashrc`.
-
----
-
-Tested on macOS.
 
 # Resources
 
