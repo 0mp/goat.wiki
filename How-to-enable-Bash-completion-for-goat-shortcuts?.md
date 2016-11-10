@@ -26,3 +26,6 @@ This is an experimental feature - it will enable shortcut completion when you us
 
 Tested on macOS.
 
+Helpful resources:
+
+- https://debian-administration.org/article/317/An_introduction_to_bash_completion_part_2
