@@ -29,6 +29,8 @@ Tested on macOS 10.12.1 running GNU bash, version 4.4.5(1)-release (x86_64-apple
 
 3. You might need to source `~/.bashrc`.
 
+4. Enjoy your completion for `goat` (`goat <TAB>` should result in showing a list of your shortcuts).
+
 # Resources
 
 - https://debian-administration.org/article/317/An_introduction_to_bash_completion_part_2
