@@ -2,7 +2,7 @@
 
 This is an experimental feature - it will enable shortcut completion when you use `goat` in Bash. It does not work for `cd`.
 
-Tested on macOS.
+Tested on macOS 10.12.1 running GNU bash, version 4.4.5(1)-release (x86_64-apple-darwin16.3.0).
 
 ## Installation
 
