@@ -1,3 +1,5 @@
+> # This is about goat v1 and doesn't apply to goat v2.
+
 # Overview
 
 This is an experimental feature - it will enable shortcut completion when you use `goat` in Bash. It does not work for `cd`.
